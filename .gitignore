@@ -1,0 +1,8 @@
+# Sesión de WhatsApp: quien tenga esta carpeta controla tu cuenta. NUNCA subirla.
+auth/
+
+node_modules/
+.env
+*.log
+.DS_Store
+Thumbs.db
